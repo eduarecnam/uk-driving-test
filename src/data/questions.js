@@ -686,3 +686,5 @@ correctAnswer: 2,
 explanation: "Average speed cameras measure the time it takes for your vehicle to travel between multiple camera points to ensure you maintain a legal speed throughout the entire zone."
 }
 ];
+
+export default questions;
