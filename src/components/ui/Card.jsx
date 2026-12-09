@@ -1,7 +1,9 @@
-import "card.css";
+import "./Card.css";
 
-function Card({ children }) {
-  return <div className="card">{children}</div>;
-}
-
-export default Card;
+export const Card = ({ children }) => {
+  return (
+    <div className="card">
+      <div className="card-content">{children}</div>
+    </div>
+  );
+};
