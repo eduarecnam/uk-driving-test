@@ -1,5 +1,9 @@
 import { Card } from './ui/Card';
 import QuestionHeader from './QuestionHeader';
+import QuestionText from './QuestionText';
+import AnswerOptions from './AnswerOptions';
+import MediaDisplay from './MediaDisplay';
+import NavigationControls from './NavigationControls';
 const QuestionView = ({
     question,
     currentQuestion,
@@ -16,6 +20,15 @@ const QuestionView = ({
                 totalQuestions={totalQuestions} 
                 timeLeft={timeLeft}
             />
+
+            <div style={{ display: "flex", gap: "1rem", flexDirection: "row"}}>
+                <div style={{ flex: 1}}>
+                    <QuestionText
+                        text={question.question}
+                        as = "p"
+                    />
+                </div>
+            </div>
         </Card>
     );
 };
