@@ -26,6 +26,13 @@ const App = () => {
 
   //get the current question object based on the currentQuestion index
   const currentQuestion = questions[state.currentQuestion];
+
+  //Handler user selecting an answer
+  const handleAnswer = (index) => {
+    //Dispatch an ANSWER action with selected index
+    dispatch({type: "ANSWER", payload: index})
+  };
+
   // Create the question view while quiz is ongoing
   const questionView = (
     <QuestionView
@@ -33,10 +40,8 @@ const App = () => {
       currentQuestion={state.currentQuestion}
       totalQuestions={questions.length}
       selectedAnswer={state.answers[state.currentQuestion]}
-      onAnswer={(answerIndex) =>
-        dispatch({ type: "ANSWER", payload: answerIndex })
-      }
       timeLeft={state.timeLeft}
+      onAnswer={handleAnswer}
       dispatch={dispatch}
     />
   );

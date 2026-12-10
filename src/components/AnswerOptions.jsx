@@ -1,10 +1,20 @@
-const AnswerOptions = ({ options, onSelect }) => {
+import {Button} from "./ui/Button";
+
+const AnswerOptions = ({ options, selectedIndex, onSelect }) => {
   return (
-    <div className="answer-options">
+    <div>
       {options.map((option, index) => (
-        <button key={index} onClick={() => onSelect(option)}>
-          {option}
-        </button>
+        <div 
+            key={index} 
+            style = {{ marginBottom: "0.5rem" }}
+        >
+          <Button
+            selected={Number(selectedIndex) === index}
+            onClick={() => onSelect(index)}
+          >
+              {option}
+          </Button>
+        </div>
       ))}
     </div>
   );

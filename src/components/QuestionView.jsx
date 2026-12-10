@@ -27,6 +27,11 @@ const QuestionView = ({
                         text={question.question}
                         as = "p"
                     />
+                    <AnswerOptions
+                        options={question.options}
+                        selectedIndex={selectedAnswer}
+                        onSelect={onAnswer}
+                    />
                 </div>
             </div>
         </Card>

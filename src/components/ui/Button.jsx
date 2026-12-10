@@ -1,11 +1,14 @@
 import "./Button.css";
 
-function Button({ text, onClick, disabled }) {
+export const Button = ({ children, selected, onClick }) => {
+  //Combine base class with variant and select/outline classes
+  const className = `button ${selected ? "selected" : "outline"}`;
   return (
-    <button className="custom-button" onClick={onClick} disabled={disabled}>
-      {text}
+    <button
+      className={className}  
+      onClick={onClick}
+    >
+      {children}
     </button>
   );
-}
-
-export default Button;
+};
