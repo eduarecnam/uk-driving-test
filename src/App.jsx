@@ -1,12 +1,12 @@
 import { useReducer } from 'react';
 import { quizReducer } from "./state/quizReducer";
 import questions from './data/questions';
-
 import './App.css'
-import TempComponent from './components/TempComponent';
 import QuestionView from './components/QuestionView';
 import ProgessBar from './components/ProgressBar';
 import AppBanner from './components/AppBanner';
+import ResultView from './components/ResultView';
+
 const initialState = {
   //start at the first question (index 0)
   currentQuestion: 0,
@@ -47,30 +47,22 @@ const App = () => {
     />
   );
 
+  //Calculate the total score by comparing user answers to correct answers
+  const score = state.answers.reduce((acc, answer, idx) =>{
+    return answer === questions[idx].correctAnswer ? acc + 1 : acc; 
+    }, 0);
+
   //Create the result view when the quiz is done.
   const resultView = (
-    <div>
-      <h2>Quiz Results</h2>
-      <p>
-        You answered {state.answers.filter((answer) => answer !== null).length} out of{" "}
-        {questions.length} questions.
-      </p>
-      <ul>
-        {questions.map((question, index) => (
-          <li key={index}>
-            Question {index + 1}:{" "}
-            {state.answers[index] !== null
-              ? `Answered: ${state.answers[index]}`
-              : "Not Answered"}
-          </li>
-        ))}
-      </ul>
-    </div>
+    <ResultView
+      score={score}
+      questions={questions}
+      answers={state.answers}
+    />
   );
 
   return (
     <div className="app-container">
-      <TempComponent state={state} dispatch={dispatch} />
 
       {/*Progress  bar at the top */}
       <ProgessBar
