@@ -6,6 +6,7 @@ import './App.css'
 import TempComponent from './components/TempComponent';
 import QuestionView from './components/QuestionView';
 import ProgessBar from './components/ProgressBar';
+import AppBanner from './components/AppBanner';
 const initialState = {
   //start at the first question (index 0)
   currentQuestion: 0,
@@ -70,12 +71,15 @@ const App = () => {
   return (
     <div className="app-container">
       <TempComponent state={state} dispatch={dispatch} />
-      
+
       {/*Progress  bar at the top */}
       <ProgessBar
         current={state.currentQuestion}
         total={questions.length}
       />
+
+      {/* App info banner */}
+      <AppBanner />
 
       {/*Main content switches based on submission.*/}
       <div className="quiz-content">
