@@ -33,6 +33,13 @@ const QuestionView = ({
                         onSelect={onAnswer}
                     />
                 </div>
+                {(question.type === "image" || question.type === "video") && (
+                    <MediaDisplay
+                        type={question.type}
+                        image={question.image}
+                        video={question.video}
+                    />
+                )}
             </div>
         </Card>
     );
