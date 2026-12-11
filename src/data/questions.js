@@ -3,7 +3,7 @@ const questions = [
     id: 1,
     type: "image",
     question: "What does this circular sign with a red border, blue background, and a single red diagonal line mean?",
-    image: "/public/images/driving_image1.jpeg",
+    image: "images/driving_image1.jpeg",
     options: [
       "No stopping at any time",
       "No waiting",
@@ -17,7 +17,7 @@ const questions = [
     id: 2,
     type: "video",
     question: "Watch the clip. As you approach the zebra crossing, what should you be prepared to do?",
-    video: "/public/images/driving_video1.mp4",
+    video: "images/driving_video1.mp4",
     options: [
       "Sound your horn to warn pedestrians",
       "Flash your headlights to let pedestrians know you are coming",
@@ -31,7 +31,7 @@ const questions = [
     id: 3,
     type: "image",
     question: "You see this triangular road sign ahead. What hazard should you expect?",
-    image: "/public/images/driving_image2.jpeg",
+    image: "images/driving_image2.jpeg",
     options: [
       "Two-way traffic straight ahead",
       "Two-way traffic crosses a one-way road",
@@ -45,7 +45,7 @@ const questions = [
     id: 4,
     type: "video",
     question: "Watch the clip. Why is the cyclist riding in the centre of the lane?",
-    video: "/public/images/driving_video2.mp4",
+    video: "images/driving_video2.mp4",
     options: [
       "To deliberately block traffic behind them",
       "Because they are preparing to turn left",
@@ -59,7 +59,7 @@ const questions = [
     id: 5,
     type: "image",
     question: "What do these zig-zag lines at a pedestrian crossing mean?",
-    image: "/public/images/driving_image1.jpeg",
+    image: "images/driving_image1.jpeg",
     options: [
       "You may park here for up to 10 minutes",
       "You must not overtake or park in this area",
@@ -73,7 +73,7 @@ const questions = [
     id: 6,
     type: "image",
     question: "What does this circular blue sign with a white arrow pointing straight ahead indicate?",
-    image: "/public/images/driving_image2.jpeg",
+    image: "images/driving_image2.jpeg",
     options: [
       "One-way traffic",
       "Ahead only",
@@ -87,7 +87,7 @@ const questions = [
     id: 7,
     type: "video",
     question: "Watch the clip. You are driving on a smart motorway and see a red 'X' above your lane. What must you do?",
-    video: "/public/images/driving_video1.mp4",
+    video: "images/driving_video1.mp4",
     options: [
       "Continue in the lane until you see an obstruction",
       "Slow down to 50 mph and stay in the lane",
@@ -114,7 +114,7 @@ const questions = [
     id: 9,
     type: "image",
     question: "What does this triangular sign showing a horse and rider warn you about?",
-    image: "/public/images/driving_image1.jpeg",
+    image: "images/driving_image1.jpeg",
     options: [
       "Bridleway crossing only",
       "Accompanied horses or ponies likely to be in or crossing the road",
@@ -128,7 +128,7 @@ const questions = [
     id: 10,
     type: "video",
     question: "Watch the clip. As you approach the roundabout, a large lorry in the left lane is signalling left but swings out to the right. Why?",
-    video: "/public/images/driving_video2.mp4",
+    video: "images/driving_video2.mp4",
     options: [
       "The driver has changed their mind and is turning right",
       "The lorry needs extra room to prevent its rear wheels from mounting the kerb",
@@ -155,7 +155,7 @@ const questions = [
     id: 12,
     type: "image",
     question: "What does this sign with a red circle and a silhouette of a car above a motorcycle mean?",
-    image: "/public/images/driving_image2.jpeg",
+    image: "images/driving_image2.jpeg",
     options: [
       "No cars or motorcycles allowed",
       "Motor vehicles only",
@@ -169,7 +169,7 @@ const questions = [
     id: 13,
     type: "video",
     question: "Watch the clip. You are driving in heavy rain and spray from the vehicle ahead reduces your visibility. What should you do?",
-    video: "/public/images/driving_video1.mp4",
+    video: "images/driving_video1.mp4",
     options: [
       "Switch on your rear fog lights",
       "Drop back to increase your separation distance and use dipped headlights",
