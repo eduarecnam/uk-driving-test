@@ -35,12 +35,18 @@ const QuestionView = ({
                 </div>
                 {(question.type === "image" || question.type === "video") && (
                     <MediaDisplay
+                        key={question.id}
                         type={question.type}
                         image={question.image}
                         video={question.video}
                     />
                 )}
             </div>
+            <NavigationControls
+                currentQuestion={currentQuestion}
+                totalQuestions={totalQuestions}
+                dispatch={dispatch}
+            />
         </Card>
     );
 };
